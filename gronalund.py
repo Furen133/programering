@@ -1,4 +1,10 @@
 import os
-import (cls)
+os.system("cls")
 
-height = float(imput)("Skriv in din längd")
+
+height = float(input("Skriv in din längd: "))
+
+if height < 140:
+    print("Du får ej åka")
+else:
+    print("Du får åka")
