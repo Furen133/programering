@@ -4,7 +4,7 @@ os.system("cls")
 
 height = float(input("Skriv in din längd: "))
 
-if height < 140:
+if height < 1.40:
     print("Du får ej åka")
 else:
     print("Du får åka")
